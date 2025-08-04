@@ -23,7 +23,7 @@ const Register = () => {
     setErr(null);
 
     try {
-      const apiUrl = `${process.env.VITE_BASE_API}/api/auth/register`;
+      const apiUrl = `${process.env.REACT_APP_API_BASE_URL}/auth/register`;
       console.log("Registering via:", apiUrl);
       await axios.post(apiUrl, inputs);
       navigate("/login");
